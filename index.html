@@ -111,7 +111,7 @@
     </div>
   </header>
 
-  <!-- ==================== 2. HERO SECTION ==================== -->
+  <!-- ==================== 2. HERO SECTION (1 SOLA IMAGEN) ==================== -->
   <section id="inicio" class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 bg-cenote maya-pattern text-piedra overflow-hidden">
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
@@ -143,10 +143,14 @@
           </div>
         </div>
 
-        <div class="lg:col-span-5 grid grid-cols-2 gap-3">
-          <img src="banner_aventura.png" alt="Yucatán Oculto Aventura" class="rounded-2xl shadow-2xl border border-piedra/20 w-full object-cover aspect-square bg-cenote-dark" />
-          <img src="banner_gastro.png" alt="Yucatán Oculto Gastronomía" class="rounded-2xl shadow-2xl border border-piedra/20 w-full object-cover aspect-square translate-y-3 bg-cenote-dark" />
-          <img src="banner_relax.png" alt="Yucatán Oculto Relax" class="col-span-2 rounded-2xl shadow-2xl border border-piedra/20 w-full max-h-56 object-cover mt-2 bg-cenote-dark" />
+        <!-- Una sola imagen grande representativa de Yucatán -->
+        <div class="lg:col-span-5">
+          <img src="https://images.unsplash.com/photo-1518635783307-d35271a39622?q=80&w=1000&auto=format&fit=crop" 
+               alt="Cenote Sagrado en Yucatán" 
+               class="rounded-3xl shadow-2xl border-2 border-izamal/30 w-full object-cover aspect-4/3 bg-cenote-dark" />
+          <p class="text-xs text-piedra/70 mt-2 text-center italic">
+            *Imagen provisional. Puedes cambiar la URL por el nombre de tu archivo cuando lo subas.
+          </p>
         </div>
       </div>
     </div>
@@ -412,7 +416,7 @@
             <div class="space-y-3">
               <p class="text-izamal font-semibold uppercase text-xs tracking-wider">Itinerario Recomendado</p>
               <p id="resRoute" class="text-piedra/95 leading-relaxed"></p>
-              <div class="bg-white/10 rounded-xl p-3.5 text-xs text-piedra/90">
+              <div class="bg-white/10 rounded-10 text-xs text-piedra/90">
                 <strong class="text-izamal block mb-1">Conexión Tren Maya &amp; Alimentadores:</strong>
                 <span id="resTrain"></span>
               </div>
@@ -510,7 +514,7 @@
         { zona: 'Chichén Itzá (Zona Tradicional)', nivel: 'Moderado', pct: 68, color: 'bg-amber-500', badge: 'bg-amber-100 text-amber-900', alt: 'Complementar con Ek Balam y Valladolid' },
         { zona: 'Mérida Centro Histórico', nivel: 'Moderado', pct: 64, color: 'bg-amber-500', badge: 'bg-amber-100 text-amber-900', alt: 'Complementar con Progreso e Izamal' },
         { zona: 'Ruta Puuc & Kabah (Alterna)', nivel: 'Óptimo', pct: 26, color: 'bg-emerald-600', badge: 'bg-emerald-100 text-emerald-900', alt: 'Ideal para turismo cultural tranquilo' },
-        { zona: 'Chocholá & Tecoh (Haciendas)', nivel: 'Óptimo', pct: 22, color: 'bg-emerald-600', badge: 'bg-emerald-100 text-emerald-900', alt: 'Alta disponibilidad para estancias de bienestar' }
+        { zona: 'Chocholá & Tecoh (Haciendas)',nivel: 'Óptimo', pct: 22, color: 'bg-emerald-600', badge: 'bg-emerald-100 text-emerald-900', alt: 'Alta disponibilidad para estancias de bienestar' }
       ]
     };
 
@@ -596,6 +600,9 @@
         resultBox.classList.remove('hidden');
         resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       });
+    }
+
+    function resetQuiz();
     }
 
     function resetQuiz() {
