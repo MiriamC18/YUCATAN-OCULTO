@@ -62,7 +62,7 @@
 </head>
 <body class="antialiased selection:bg-izamal selection:text-ink">
 
-  <!-- NAVBAR FIJO -->
+  <!-- ==================== 1. NAVBAR FIJO ==================== -->
   <header class="fixed top-0 inset-x-0 z-50 bg-piedra/95 backdrop-blur-md border-b border-piedra-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between py-3.5">
       <a href="#inicio" class="flex items-center gap-2.5 group">
@@ -77,13 +77,16 @@
           <span class="text-[11px] uppercase tracking-widest text-cenote-light font-semibold">Aventura · Calma · Sabor</span>
         </div>
       </a>
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-ink/85">
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-ink/85">
         <a href="#propuesta" class="hover:text-cenote transition-colors">Propuesta</a>
-        <a href="#impacto" class="hover:text-cenote transition-colors">Impacto</a>
-        <a href="#monitor" class="hover:text-cenote transition-colors">Monitor de Saturación</a>
+        <a href="#monitor" class="hover:text-cenote transition-colors">Monitor</a>
         <a href="#rutas" class="hover:text-cenote transition-colors">Rutas</a>
+        <a href="#quiz" class="hover:text-cenote transition-colors">Quiz</a>
         <a href="#red-tren" class="hover:text-cenote transition-colors">Red Tren Maya</a>
+        <a href="#plan-digital" class="hover:text-cenote transition-colors">Plan Digital</a>
       </nav>
+
       <div class="flex items-center gap-3">
         <a href="https://www.tiktok.com/@yucatan.oculto0?_r=1&_t=ZS-9BZMx8eNfvC" target="_blank" rel="noopener noreferrer"
            class="inline-flex items-center gap-2 bg-izamal hover:bg-izamal-dark text-ink font-semibold text-sm px-4 py-2.5 rounded-xl shadow-sm transition-all">
@@ -97,16 +100,18 @@
         </button>
       </div>
     </div>
+
     <div id="mobileMenu" class="hidden md:hidden bg-piedra border-t border-piedra-border px-6 py-4 space-y-3 text-sm font-medium">
       <a href="#propuesta" class="block py-1.5 text-ink hover:text-cenote">Propuesta</a>
-      <a href="#impacto" class="block py-1.5 text-ink hover:text-cenote">Impacto</a>
-      <a href="#monitor" class="block py-1.5 text-ink hover:text-cenote">Monitor de Saturación</a>
+      <a href="#monitor" class="block py-1.5 text-ink hover:text-cenote">Monitor</a>
       <a href="#rutas" class="block py-1.5 text-ink hover:text-cenote">Rutas</a>
+      <a href="#quiz" class="block py-1.5 text-ink hover:text-cenote">Quiz</a>
       <a href="#red-tren" class="block py-1.5 text-ink hover:text-cenote">Red Tren Maya</a>
+      <a href="#plan-digital" class="block py-1.5 text-ink hover:text-cenote">Plan Digital</a>
     </div>
   </header>
 
-  <!-- HERO SECTION -->
+  <!-- ==================== 2. HERO SECTION ==================== -->
   <section id="inicio" class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 bg-cenote maya-pattern text-piedra overflow-hidden">
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
@@ -115,22 +120,29 @@
             <span class="w-2 h-2 rounded-full bg-izamal animate-pulse"></span>
             Campaña Turística Inteligente · Temporada Alta &amp; Sostenibilidad
           </div>
+
           <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-piedra">
             Yucatán Oculto: <span class="text-izamal italic">Aventura, Calma y Sabor</span>
           </h1>
+
           <p class="text-lg sm:text-xl text-piedra/90 leading-relaxed max-w-2xl">
             Redistribución inteligente de flujos turísticos mediante <strong>Ciencia de Datos</strong>, optimización intermodal con el <strong>Tren Maya</strong> e hipersegmentación digital. Una campaña que convierte identidad en experiencia y datos en demanda real.
           </p>
+
           <div class="flex flex-wrap items-center gap-4 pt-2">
             <a href="#rutas" class="inline-flex items-center gap-2 bg-izamal hover:bg-izamal-dark text-ink font-bold px-6 py-3.5 rounded-xl shadow-lg transition-all">
               <span>Explorar Rutas</span>
             </a>
+            <a href="#quiz" class="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 text-piedra border border-izamal/50 font-semibold px-6 py-3.5 rounded-xl backdrop-blur-sm transition-all">
+              <span>Hacer Quiz Viajero</span>
+            </a>
             <a href="https://www.tiktok.com/@yucatan.oculto0?_r=1&_t=ZS-9BZMx8eNfvC" target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-piedra border border-piedra/30 font-semibold px-6 py-3.5 rounded-xl backdrop-blur-sm transition-all">
-              <span>Ver videos en @yucatan.oculto0</span>
+               class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-piedra border border-piedra/30 font-semibold px-5 py-3.5 rounded-xl backdrop-blur-sm transition-all">
+              <span>@yucatan.oculto0</span>
             </a>
           </div>
         </div>
+
         <div class="lg:col-span-5 grid grid-cols-2 gap-3">
           <img src="banner_aventura.png" alt="Yucatán Oculto Aventura" class="rounded-2xl shadow-2xl border border-piedra/20 w-full object-cover aspect-square bg-cenote-dark" />
           <img src="banner_gastro.png" alt="Yucatán Oculto Gastronomía" class="rounded-2xl shadow-2xl border border-piedra/20 w-full object-cover aspect-square translate-y-3 bg-cenote-dark" />
@@ -140,7 +152,7 @@
     </div>
   </section>
 
-  <!-- LA OPORTUNIDAD Y EL IMPACTO -->
+  <!-- ==================== 3. LA OPORTUNIDAD Y EL IMPACTO ==================== -->
   <section id="propuesta" class="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
     <div class="text-center max-w-3xl mx-auto mb-14">
       <span class="text-xs font-bold uppercase tracking-widest text-cenote-light">Propuesta de Valor</span>
@@ -149,6 +161,7 @@
         Mientras los polos tradicionales enfrentan sobrecupo y desgaste, decenas de municipios yucatecos tienen infraestructura, cultura viva y conectividad lista para recibir viajeros de alto valor.
       </p>
     </div>
+
     <div class="grid md:grid-cols-2 gap-6 mb-14">
       <div class="bg-piedra-warm/80 border border-piedra-border rounded-2xl p-7">
         <span class="text-xs font-bold uppercase tracking-wider text-red-700">Escenario Tradicional</span>
@@ -168,6 +181,7 @@
           </li>
         </ul>
       </div>
+
       <div class="bg-white border-2 border-cenote/20 rounded-2xl p-7 shadow-sm">
         <span class="text-xs font-bold uppercase tracking-wider text-cenote">Modelo Yucatán Oculto</span>
         <h3 class="font-serif text-xl font-bold text-cenote mt-1 mb-4">Dispersión Inteligente Intermodal</h3>
@@ -187,6 +201,7 @@
         </ul>
       </div>
     </div>
+
     <div id="impacto" class="grid md:grid-cols-3 gap-6">
       <div class="card-hover bg-cenote text-piedra rounded-2xl p-7 relative overflow-hidden">
         <span class="inline-block text-xs font-bold uppercase tracking-wider bg-white/10 text-izamal px-3 py-1 rounded-full mb-4">Redistribución Diaria</span>
@@ -209,7 +224,7 @@
     </div>
   </section>
 
-  <!-- MONITOR DE SATURACIÓN INTERACTIVO (LA ALERTA) -->
+  <!-- ==================== 4. MONITOR DE SATURACIÓN (ALERTA) ==================== -->
   <section id="monitor" class="py-20 lg:py-24 bg-piedra-warm border-y border-piedra-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
@@ -244,7 +259,6 @@
         </a>
       </div>
 
-      <!-- Tarjetas de Monitoreo -->
       <div id="monitor-cards" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
       <p class="text-xs text-ink/60 mt-6 italic">
         *Nota metodológica: Indicadores calibrados con series históricas de visitantes INAH Yucatán y ocupación hotelera SEFOTUR, integrados al modelo de redistribución de 6,400 turistas/día sobre 9,200 plazas receptivas.
@@ -252,7 +266,7 @@
     </div>
   </section>
 
-  <!-- TRES PILARES DE EXPERIENCIA -->
+  <!-- ==================== 5. TRES PILARES DE EXPERIENCIA ==================== -->
   <section id="rutas" class="py-20 lg:py-24 bg-piedra">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-12">
@@ -298,7 +312,128 @@
     </div>
   </section>
 
-  <!-- RED MULTIMODAL TREN MAYA -->
+  <!-- ==================== 6. QUIZ VIAJERO INTERACTIVO ==================== -->
+  <section id="quiz" class="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-cenote-light bg-cenote-soft px-3 py-1 rounded-full">
+        Motor de Hipersegmentación
+      </span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cenote mt-3">
+        Quiz Inteligente: Descubre tu Ruta Ideal
+      </h2>
+      <p class="text-ink/80 mt-3">
+        Responde en segundos y te recomendamos la ruta y estación del Tren Maya que mejor encaja contigo y con menor saturación.
+      </p>
+    </div>
+
+    <div class="bg-white border border-piedra-border rounded-3xl shadow-xl p-6 sm:p-10">
+      <form id="travelQuizForm" class="space-y-8">
+        <div>
+          <label class="block font-serif text-xl font-bold text-ink mb-3">
+            1. ¿Qué buscas principalmente en este viaje por Yucatán?
+          </label>
+          <div class="grid sm:grid-cols-3 gap-3.5">
+            <label class="cursor-pointer">
+              <input type="radio" name="interest" value="aventura" class="peer sr-only" required checked />
+              <div class="p-4 rounded-2xl border-2 border-piedra-border peer-checked:border-cenote peer-checked:bg-cenote-soft/60 transition-all h-full">
+                <span class="font-bold text-cenote block">Aventura cultural</span>
+                <span class="text-xs text-ink/75 mt-1 block">Zonas arqueológicas sin multitudes y selva viva.</span>
+              </div>
+            </label>
+
+            <label class="cursor-pointer">
+              <input type="radio" name="interest" value="gastro" class="peer sr-only" />
+              <div class="p-4 rounded-2xl border-2 border-piedra-border peer-checked:border-izamal-dark peer-checked:bg-izamal-soft/60 transition-all h-full">
+                <span class="font-bold text-ink block">Sabores locales</span>
+                <span class="text-xs text-ink/75 mt-1 block">Cocina tradicional maya, mercados y pueblos mágicos.</span>
+              </div>
+            </label>
+
+            <label class="cursor-pointer">
+              <input type="radio" name="interest" value="relax" class="peer sr-only" />
+              <div class="p-4 rounded-2xl border-2 border-piedra-border peer-checked:border-cenote-light peer-checked:bg-cenote-soft/60 transition-all h-full">
+                <span class="font-bold text-cenote-light block">Descanso y bienestar</span>
+                <span class="text-xs text-ink/75 mt-1 block">Haciendas históricas, cenotes tranquilos y calma.</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <label for="budget" class="block font-serif text-lg font-bold text-ink mb-2">
+              2. Presupuesto estimado por día (MXN)
+            </label>
+            <select id="budget" name="budget" class="w-full rounded-xl border border-piedra-border bg-piedra px-4 py-3 text-sm font-medium text-ink focus:outline-none focus:border-cenote">
+              <option value="moderado">$1,500 – $2,800 MXN (Experiencia local)</option>
+              <option value="medio_alto" selected>$2,800 – $5,000 MXN (Confort &amp; curaduría)</option>
+              <option value="premium">Más de $5,000 MXN (Haciendas &amp; boutique)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="days" class="block font-serif text-lg font-bold text-ink mb-2">
+              3. Duración del viaje
+            </label>
+            <select id="days" name="days" class="w-full rounded-xl border border-piedra-border bg-piedra px-4 py-3 text-sm font-medium text-ink focus:outline-none focus:border-cenote">
+              <option value="3">Escapada corta (2 a 3 días)</option>
+              <option value="5" selected>Viaje equilibrado (4 a 5 días)</option>
+              <option value="7">Inmersión total (6 o más días)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="pt-2 flex flex-wrap items-center justify-between gap-4">
+          <p class="text-xs text-ink/65">
+            Recomendación basada en capacidad de carga territorial y conectividad intermodal.
+          </p>
+          <button type="submit" class="w-full sm:w-auto bg-cenote hover:bg-cenote-light text-piedra font-bold px-8 py-3.5 rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+            <span>Calcular mi Ruta Ideal</span>
+          </button>
+        </div>
+      </form>
+
+      <div id="quizResult" class="hidden mt-8 pt-8 border-t border-piedra-border">
+        <div class="bg-cenote text-piedra rounded-2xl p-6 sm:p-8 relative overflow-hidden">
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-piedra/15 pb-5 mb-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-izamal">Perfil Asignado</span>
+              <h3 id="resTitle" class="font-serif text-2xl sm:text-3xl font-bold text-piedra mt-1">
+                Explorador Cultural · Aventura
+              </h3>
+            </div>
+            <div class="bg-white/10 border border-izamal/40 rounded-2xl px-5 py-3 text-center">
+              <span class="text-[11px] uppercase tracking-wider text-piedra/80 block">Índice de Afinidad</span>
+              <strong id="resScore" class="font-serif text-2xl sm:text-3xl font-bold text-izamal">9.4 / 10</strong>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6 text-sm sm:text-base">
+            <div class="space-y-3">
+              <p class="text-izamal font-semibold uppercase text-xs tracking-wider">Itinerario Recomendado</p>
+              <p id="resRoute" class="text-piedra/95 leading-relaxed"></p>
+              <div class="bg-white/10 rounded-xl p-3.5 text-xs text-piedra/90">
+                <strong class="text-izamal block mb-1">Conexión Tren Maya &amp; Alimentadores:</strong>
+                <span id="resTrain"></span>
+              </div>
+            </div>
+
+            <div class="bg-cenote-dark/70 rounded-xl p-5 border border-piedra/10 flex flex-col justify-between">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-izamal mb-2">Impacto Positivo de tu Elección</p>
+                <p id="resImpact" class="text-sm text-piedra/85 leading-relaxed"></p>
+              </div>
+              <button type="button" onclick="resetQuiz()" class="mt-5 w-full bg-izamal hover:bg-izamal-dark text-ink font-bold py-2.5 px-4 rounded-xl text-sm transition-colors">
+                Reiniciar Quiz y Probar Otro Perfil
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. RED MULTIMODAL TREN MAYA ==================== -->
   <section id="red-tren" class="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto bg-piedra-warm/50 rounded-3xl my-12 border border-piedra-border">
     <div class="text-center max-w-3xl mx-auto mb-12">
       <span class="text-xs font-bold uppercase tracking-widest text-cenote-light">Conectividad Inteligente</span>
@@ -313,7 +448,7 @@
     </div>
   </section>
 
-  <!-- ESTRATEGIA DIGITAL Y EMBUDO DE MEDIOS -->
+  <!-- ==================== 8. ESTRATEGIA DIGITAL Y EMBUDO DE MEDIOS ==================== -->
   <section id="plan-digital" class="py-20 lg:py-24 bg-piedra">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-14">
@@ -341,7 +476,7 @@
     </div>
   </section>
 
-  <!-- FOOTER -->
+  <!-- ==================== FOOTER ==================== -->
   <footer class="bg-cenote-dark text-piedra py-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
       <div>
@@ -416,6 +551,56 @@
           <p class="text-xs text-cenote font-medium mt-4 pt-3 border-t border-gray-100">${item.alt}</p>
         </div>
       `).join('');
+    }
+
+    const quizProfiles = {
+      aventura: {
+        title: 'Explorador Cultural · Aventura',
+        score: '9.4 / 10',
+        route: 'Recorre Ek Balam, la Ruta Puuc (Kabah y Mayapán) y cenotes de baja afluencia acompañados por guías locales.',
+        train: 'Estaciones Mérida Teya, Izamal y Valladolid con enlace alimentador hacia zonas arqueológicas alternas.',
+        impact: 'Ayudas a aliviar la presión sobre Chichén Itzá y llevas ingresos directos a cooperativas locales.'
+      },
+      gastro: {
+        title: 'Foodie de Raíces · Sabor',
+        score: '9.6 / 10',
+        route: 'Vive la cocina tradicional en Izamal, Maní (cuna del poc chuc), Ticul y la costa de Progreso.',
+        train: 'Estación Izamal y Mérida Teya conectadas con mercados tradicionales y cocineras mayas.',
+        impact: 'Impulsas ingredientes regionales, recetas de horno de tierra y negocios familiares yucatecos.'
+      },
+      relax: {
+        title: 'Viajero de Calma · Wellness & Haciendas',
+        score: '9.5 / 10',
+        route: 'Descansa en haciendas históricas y cenotes tranquilos en Chocholá, Tecoh y Valladolid.',
+        train: 'Estaciones Maxcanú, Mérida Teya y Valladolid ideales para traslados pausados.',
+        impact: 'Promueves estancias de menor impacto y mayor bienestar en comunidades con disponibilidad.'
+      }
+    };
+
+    const quizForm = document.getElementById('travelQuizForm');
+    if (quizForm) {
+      quizForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const selected = document.querySelector('input[name="interest"]:checked')?.value || 'aventura';
+        const days = document.getElementById('days').value;
+        const budget = document.getElementById('budget').value;
+        const profile = quizProfiles[selected];
+
+        document.getElementById('resTitle').textContent = profile.title;
+        document.getElementById('resScore').textContent = profile.score;
+        document.getElementById('resRoute').textContent = `${profile.route} Sugerencia ajustada a ${days} días y perfil ${budget.replace('_', ' / ')}.`;
+        document.getElementById('resTrain').textContent = profile.train;
+        document.getElementById('resImpact').textContent = profile.impact;
+
+        const resultBox = document.getElementById('quizResult');
+        resultBox.classList.remove('hidden');
+        resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+    }
+
+    function resetQuiz() {
+      document.getElementById('quizResult').classList.add('hidden');
+      document.getElementById('quiz').scrollIntoView({ behavior: 'smooth' });
     }
 
     setTemporada('alta');
